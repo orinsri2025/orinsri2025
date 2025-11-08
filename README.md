@@ -1,4 +1,4 @@
-# 👋 Halo, Saya [orinsri2025]!
+# 👋 Halo, Saya Orin Damayanti Sriyanti 
 Saya adalah siswa SMK Syafa’atul Ummah jurusan **Rekayasa Perangkat Lunak (RPL)**.  
 Saya suka belajar tentang pemrograman web, aplikasi, dan teknologi masa depan.
 
