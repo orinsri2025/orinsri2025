@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Halo, Saya [orinsri2025]!
+Saya adalah siswa SMK Syafa’atul Ummah jurusan **Rekayasa Perangkat Lunak (RPL)**.  
+Saya suka belajar tentang pemrograman web, aplikasi, dan teknologi masa depan.
 
-<!--
-**orinsri2025/orinsri2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💡 Minat Saya
+- Pengembangan Web (HTML, CSS, JavaScript)
+- Pemrograman Backend (PHP, Laravel)
+- Database dan API
+- Cloud Computing
 
-Here are some ideas to get you started:
+## 🎯 Tujuan Saya
+Menjadi developer yang bermanfaat dan berkontribusi untuk masyarakat melalui teknologi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Hubungi Saya
+- 📧 Email: [rieeshirin@gmail.com]
+- 🚀 Media Sosial: [@sriyanti9782]
+- 💻 GitHub: [https://github.com/orinsri2025](https://github.com/orinsri2025)
